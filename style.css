@@ -1,0 +1,155 @@
+*{
+    margin: 0%;
+    padding: 0%;
+}
+
+nav{
+    background-color: black;
+    color: rgb(255, 200, 0);
+    padding: 6px;
+}
+
+li,h3,ul{
+    display: inline;
+    font-family:cursive;
+}
+
+ul{
+    margin-left: 1000px;
+    padding: 10px;
+}
+
+.top{
+    margin-right: 10px;
+   
+}
+
+li{
+    color:rgb(255, 255, 255) ;
+    cursor: pointer;
+    
+}
+
+li:hover{
+    color: rgb(255, 200, 0);
+
+}
+
+input{
+    width:70%;
+    padding: 07px;
+}
+
+.search {
+    padding:20px;
+    text-align: center;
+   
+}
+.search input{
+    border-radius:89px;
+
+}
+
+.search input:hover{
+  box-shadow: 5px 5px 10px 2px  rgb(94, 90, 90);
+  background-color: white;
+}
+
+#img{
+    display: flex;
+    width: 100vw;
+    height: 470px;
+    position: relative;
+    opacity: 74%;
+}
+
+.as{
+    position: absolute;    
+    top: 42%;
+    left: 50%;
+    color: rgb(255, 255, 255);
+    transform: translate(-50%,-50%);
+    font-size: 32px;
+    font-weight: bold;
+}
+
+.bs{
+    position: absolute;    
+    top: 50%;
+    left: 50%;
+    color: rgb(255, 255, 255);
+    transform: translate(-50%,-50%);
+    font-size: 78px;
+    font-weight: bold;
+}
+    
+.cs{
+    position: absolute;    
+    top: 59%;
+    left: 50%;
+    color: rgb(255, 255, 255);
+    background-color:  rgb(255, 200, 0);
+    transform: translate(-50%,-50%);
+    font-size: 18px;
+    font-weight: bold;
+    padding: 4.5px;
+    font-family: 'Times New Roman', Times, serif;
+    border: none;
+    border-radius: 28px;
+}
+
+.services{
+   position: absolute;
+   top: 610px;
+   font-size: xx-large;
+   font-family:unset;
+   margin-left: -30px;
+   border: none;
+}
+
+.iu{
+    position: absolute;
+    top: 650px;
+    font-size: medium;
+    margin-left:36%;
+}
+
+.image-grid{
+  display: grid;
+  grid-template-columns: repeat(3, 1fr); /* 3 images per row */
+  gap: 40px 40px;
+  width: 90%;
+  margin-top: 60px;
+  margin: 100px auto;
+}
+
+.card{
+  text-align: center;
+  transition: 0.5s ease;
+  cursor: pointer;
+}
+
+.image-grid:hover > :not(:hover){
+    opacity: 0.3;
+}
+
+.card:hover{
+    transform: scale(1.1);
+}
+.card img{
+  width: 100%;
+  height: 220px;
+  object-fit: cover;
+  border-radius: 8px;
+}
+
+.card h3{
+  margin-top: 10px;
+  font-family: cursive;
+}
+
+.card p{
+  font-family:monospace;
+  font-size: 16px;
+  opacity: 0.8;
+}
